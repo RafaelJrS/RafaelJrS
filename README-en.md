@@ -9,16 +9,18 @@
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=RafaelJrS&color=blue" alt="Profile views" />
   <img src="https://img.shields.io/badge/ISTQB-CTFL-2EAD33?style=flat" alt="ISTQB CTFL" />
+  <img src="https://img.shields.io/badge/Playwright-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="Playwright & TypeScript" />
+  <img src="https://img.shields.io/badge/AI--Driven-QA-8B5CF6?style=flat" alt="AI-Driven QA" />
 </p>
 
-### 🧠 Software Quality Analyst & QA Engineer
+### 🧠 Software Quality Engineer (QA) | Playwright · TypeScript · AI-Driven QA
 
-I am a Software Quality specialist certified by **CTFL (ISTQB)**, focused on ensuring excellence, stability, and security in the projects I work on. I apply the *Shift-Left Testing* culture, integrating quality from software conception all the way to production delivery.
+I am a Software Quality specialist certified by **CTFL (ISTQB)**, focused primarily on **modern test automation with Playwright, TypeScript, and Artificial Intelligence**. I apply the *Shift-Left Testing* culture, integrating quality, reliability, and speed from software conception to continuous production delivery.
 
-- 🛡️ **Engineering & Standards:** I execute test planning and modeling strictly aligned with **ISTQB** standards.
-- 🤖 **AI-Driven QA:** I actively use **Artificial Intelligence** tools in my projects to leverage test scenario creation, optimize locators, generate mock data, and refactor automation code across multiple languages.
-- ⚙️ **Cross-Platform Automation:** Specialist in creating robust E2E automation frameworks and scripts for **Web, API, and Mobile**.
-- 📚 **Continuous Evolution:** Always staying at the forefront of software quality, integrating new CI/CD technologies and Clean Code practices for QA.
+- 🎭 **Playwright & TypeScript:** Scalable E2E test automation architecture using **Page Object Model (POM)**, Custom Fixtures, resilient locators, accessibility audits (`axe-core`), and **GitHub Actions CI/CD** pipelines.
+- 🤖 **AI-Driven QA:** Actively leveraging **Artificial Intelligence** (prompt engineering, agents, and MCPs such as Playwright MCP) to accelerate test scenario design, optimize locators, generate dynamic test data, and refactor automation suites.
+- 🛡️ **Engineering & Standards (ISTQB):** Test strategy, planning, and modeling aligned with **ISTQB** standards and Clean Code practices for QA.
+- ⚙️ **Multi-Layer Automation:** Beyond my core focus on Web E2E with Playwright + TypeScript, I bring hands-on experience in **REST API testing** (`Java`, `REST-Assured`, `Cucumber BDD`) and **Robot Framework** (`Python`).
 - 🎮 **Beyond Code:** Passionate about geek culture, gaming, series, and good movies.
 
 <br clear="right">
@@ -26,21 +28,23 @@ I am a Software Quality specialist certified by **CTFL (ISTQB)**, focused on ens
 ### 🛠️ Tech Stack & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,ts,js,python,nodejs,cypress,selenium,postman,docker,postgres,sqlite,git,github,githubactions,vscode" height="32" alt="Tech Stack" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" height="32" alt="Playwright" title="Playwright" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,githubactions,git,github,java,python,postman,docker,cypress,selenium,postgres,sqlite,vscode" height="32" alt="Tech Stack" />
   <img src="https://cdn.simpleicons.org/robotframework/00C0B5" height="32" alt="Robot Framework" title="Robot Framework" />
   <img src="https://cdn.simpleicons.org/cucumber/23D96C" height="32" alt="Cucumber" title="Cucumber BDD" />
   <img src="https://cdn.simpleicons.org/jira/0052CC" height="32" alt="Jira" title="Jira" />
 </p>
 
-### 🚀 Featured Automation Projects
+### ⭐ Featured Automation Projects (★ Starred)
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| 🔹 **[Play-swaglabs](https://github.com/RafaelJrS/Play-swaglabs)** | `Playwright` `TypeScript` | Modern Web E2E test automation suite built with Playwright and TypeScript. |
-| 🤖 **[swaglabs_robotframework](https://github.com/RafaelJrS/swaglabs_robotframework)** | `Robot Framework` `Python` | Structured E2E automated test suite using Robot Framework. |
-| 🛒 **[AmazonTesteRobot](https://github.com/RafaelJrS/AmazonTesteRobot)** | `Robot Framework` `BDD` | Automated e-commerce search and validation flows on Amazon. |
-| ☕ **[SeuBarrigaSeleniumWebDriver](https://github.com/RafaelJrS/SeuBarrigaSeleniumWebDriver)** | `Selenium` `Java` | Functional Web test automation built with Java and Selenium WebDriver. |
+| 🎭 **[automationpratice-pw](https://github.com/RafaelJrS/automationpratice-pw)** ⭐ | `Playwright` `TypeScript` `AI-Driven QA` `CI/CD` | Complete Web E2E automation suite (POM, Custom Fixtures, Axe-core & GitHub Actions) for Automation Practice e-commerce. |
+| 🔹 **[Play-swaglabs](https://github.com/RafaelJrS/Play-swaglabs)** ⭐ | `Playwright` `TypeScript` `POM` | Modern Web E2E test automation suite built with Playwright, TypeScript, POM, and resilient locators. |
+| ☕ **[ServeRest-java](https://github.com/RafaelJrS/ServeRest-java)** ⭐ | `Java` `REST-Assured` `Cucumber BDD` | Modular REST API test automation engine (59 scenarios, JSON Schema, PicoContainer & YAML DataPool). |
+| 🤖 **[swaglabs_robotframework](https://github.com/RafaelJrS/swaglabs_robotframework)** ⭐ | `Robot Framework` `Python` | Layered E2E automated test suite built with Robot Framework and Python. |
+
+> ⭐ [View all repositories sorted by stars](https://github.com/RafaelJrS?tab=repositories&sort=stargazers)
 
 ### ⚙️ GitHub Analytics
 
